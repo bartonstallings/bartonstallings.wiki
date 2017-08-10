@@ -1,0 +1,21 @@
+Many people want to learn how to cook delicious meals, but doing this can be pretty difficult for new beginners. Since cooking skills are based on experience, the more you practice the better you will get. Here in this article are some tips for beginners that can help you get started and avoid common mistakes.
+
+Ensure that your baked fish is moist and tender by cooking "en papillote". This is a French technique that refers to fish baked in a parchment-paper packet. Place the fish and vegetables of your choice in the center of a large piece of parchment-paper. Bring the edges of the paper together, crease them tightly to form a seal, and bake for 10 to 15 minutes at 450 degrees. The fish and vegetables steam in the packet, keeping them moist and tender, and creating a tasty, healthy dish. (Clean-up is just as easy - simply throw away the paper after eating!)
+
+To take the metallic taste out of canned pumpkin pie filling, heat the filling with all of your spices first. Simply mixing your filling with the other ingredients and then baking traps the metallic taste in your finished pie. But by heating your pumpkin filling alone with the spices first, you release the metallic taste of the filling and simultaneously imbue it with the richer taste of spices like nutmeg, cinnamon and ginger. Do check out [https://plus.google.com/113764702294057295591](https://plus.google.com/113764702294057295591) for more details.
+
+Frozen vegetables should only be used as a last resort in home cooking. Though they are cheap and usually available year-round, they fall far short of fresh vegetables in several important areas. Frozen vegetables have lost some of their healthy vitamins and nutrients. They often have unhealthy food additives. They also tend to taste worse than their fresh counterparts.
+
+Don't substitute romaine lettuce when making caesar salad. Romaine has the perfect texture and flavor to stand up to the strong ingredients in a classic caesar dressing, such as garlic, anchovies and parmesan cheese. Select romaine that has dark green outer leaves that curl away from the center. To store, leave the head whole and unwashed in the refrigerator, and tear off leaves as needed.
+
+Never use oil when you are boiling pasta. Try not to let any oil get in the pot when you are boiling water to cook your pasta. The oil will transfer to the pasta. This will leave the noodles slick, which means any sauce you put on them later will not stick.
+
+Do not keep your spices above your stove. They need to be located in a cool, dark area; if they are exposed to either warm conditions or a light source, they will not taste as good and your cooking will suffer as a result. Think about using one of the cabinets near your refrigerator as a storage space.
+
+One of the best cooking tips for moist and flavorful meat is to take the time to marinate. The simple truth is that the longer you marinate your meat, the more intense and enjoyable the flavor will be. A good rule of thumb is to marinate overnight whenever possible " longer is even better. For safety sake, be sure to keep food covered and chilled in the refrigerator as it marinates.
+
+Use a few tablespoons of sugar in the boiling water when cooking orange and yellow vegetables. Foods like squash and corn have a natural sweetness to them that is brought out when cooked in sugared water. This is a great way to get some healthy veggies into a kids diet as well as yours.
+
+When creating your next masterpiece in the kitchen, a good tip is to have all your ingredients in one place. You may want to even measure everything out ahead of time, and have all your utensils at hand, as well, so it isn't a mad dash from one part of the kitchen to another just to find something you need or forgot.
+
+Becoming a great cook is no easy feat. It takes a lot of time and effort, not to mention sometimes making a mess. But these tips can give you valuable advice that others learn through painful mistakes. If you follow these tips, making healthy, delicious meals will be simple and easy. Kindly visit [website](http://blog.opentable.com/2017/the-stalwarts-7-classic-toronto-restaurants-to/) for additional information.
